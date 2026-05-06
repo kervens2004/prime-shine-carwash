@@ -1,0 +1,28 @@
+{
+  "businessName": "Prime Shine Mobile Detailing",
+  "tagline": "Premium Mobile Detailing Memberships",
+  "heroTitle": "Keep your vehicle clean without leaving home.",
+  "heroText": "Monthly auto-pay memberships and one-time detailing for cars, SUVs, and trucks. We come to your home, office, or preferred location.",
+  "phone": "+18483364638",
+  "instagram": "https://instagram.com/",
+  "serviceArea": "Broward County, Weston, Fort Lauderdale, Pembroke Pines, Miami Gardens",
+  "basicName": "Basic Membership",
+  "basicPrice": "$40/month",
+  "basicDescription": "Exterior hand wash, microfiber dry, tire shine, rim wipe, exterior windows, quick vacuum, and light interior wipe.",
+  "basicLink": "https://square.link/u/NR5mDYbn",
+  "standardName": "Standard Membership",
+  "standardPrice": "$99/month",
+  "standardDescription": "Everything in Basic plus spray wax, door jamb wipe, better interior wipe-down, interior windows, and fresh scent.",
+  "standardLink": "https://square.link/u/KgEbgbyK",
+  "premiumName": "Premium Membership",
+  "premiumPrice": "$199/month",
+  "premiumDescription": "Everything in Standard plus deeper vacuum, light stain attention, trim refresh, high-gloss finish, and premium touches.",
+  "premiumLink": "https://square.link/u/KXPtK6sN",
+  "oneTimeTitle": "One-Time Service",
+  "oneTimeText": "Call or text to book a single mobile detail.",
+  "aboutText": "Prime Shine Mobile Detailing provides reliable, premium mobile detailing services directly at your location.",
+  "tipLink": "https://square.link/u/BQhgoE4k",
+  "galleryImages": [
+    "/uploads/1777999027528-246399958.jpeg"
+  ]
+}
